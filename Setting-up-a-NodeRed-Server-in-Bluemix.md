@@ -15,4 +15,6 @@ Now everyone can open your node-red editor with the link and read and write your
   * This includes going to the Bluemix dashboard (https://console.eu-gb.bluemix.net, click on your Node-Red app in the dashboard, go to environment variables, click on user-defined and add two variables as instructed.
   * _Note that if you have problems finding the environment variables of your NodeRed app in Bluemix, you might want to try to use Bluemix in classic mode (click on your settings at the top-right of your Bluemix dashboard to find this option)._
 * Your application will be restarted, so you might get an error if you go back to your NodeRed link. After a few moments it's restarted and you see a password screen when opening NodeRed.
+
+
 You have a working NodeRed instance :)!
