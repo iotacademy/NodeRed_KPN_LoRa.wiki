@@ -13,7 +13,7 @@ To show you how to program your own LoRa Application Server we chose NodeRed as 
 Now everyone can open your node-red editor with the link and read and write your flows. Let's password protect it.
 * Go back to your initial node red link and click on "Learn how to password-protect your instance": 
   * This includes going to the Bluemix dashboard (https://console.eu-gb.bluemix.net, click on your Node-Red app in the dashboard, go to environment variables, click on user-defined and add two variables as instructed.
-  * _Note that if you have problems finding the environment variables of your NodeRed app in Bluemix, you might want to try to use Bluemix in classic mode (click on your settings at the top-right of your Bluemix dashboard to find this option)._
+  * _Note: to find the environment variables, go to your dashboard, click on on your app (in the 'NAME' column), select 'Runtime' from the available options and select 'environment variables' from the options in the center screen._
 * Your application will be restarted, so you might get an error if you go back to your NodeRed link. After a few moments it's restarted and you see a password screen when opening NodeRed.
 
 
